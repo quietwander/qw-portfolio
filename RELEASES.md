@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.5 · Targets by type
+
+- **In the app since:** 2026-11-28
+- **Published:** 2026-11-28 (tag `v1.5`)
+- **MIT from:** 2028-11-28
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 439,314 | `20dcb5d7c11c9feb8bc2036de09affe7feb946ea220bd14856d24c3e516d243d` |
+| `sw.js` | 730 | `b0fad1b99ff364ddbeeb36f72471aad653fb6fab789b08089a67b4ad65102d2d` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: Set your target allocation by type (Equities, Fixed Income, Cash & Reserves, Other) or by asset class. The choice is saved with your data, so every device measures drift the same way. Asset classes and Target allocation are now one Setup section, Asset allocation: your classes grouped under their type, with your targets, and Use types only to keep one class per type. New Insights settings choose how far off target counts, and when the notes on cash in retirement accounts and losses you could harvest show; each note now says what it is showing. A target must be from 0 to 100%.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+20dcb5d7c11c9feb8bc2036de09affe7feb946ea220bd14856d24c3e516d243d  index.html
+b0fad1b99ff364ddbeeb36f72471aad653fb6fab789b08089a67b4ad65102d2d  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.4.3 · Passkey unlock
 
 - **In the app since:** 2026-11-26
