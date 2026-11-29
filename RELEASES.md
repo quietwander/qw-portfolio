@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.5.1 · Your targets and accounts
+
+- **In the app since:** 2026-11-29
+- **Published:** 2026-11-29 (tag `v1.5.1`)
+- **MIT from:** 2028-11-29
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 465,670 | `71ee534511a821c8cb93f29c24c3eb7b96e1cde1e02c5ccbd2e30c72b75154c0` |
+| `sw.js` | 732 | `4ce46e6b6a150bd038acb33096251615da1b025b73d20a1417af46b548d184fd` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: Compare your return in Performance with “Your targets”, a benchmark built from your own target allocation, one fund per type, keeping each year's plan; choose its funds in Setup, Benchmarks. Accounts are grouped by tax bucket in Setup and on the Dashboard, in your own order: move them with the arrows, or Sort A–Z; that order is used on every tab. Insights says when your targets don't add up to 100%. If the app ever can't open your data, it now says so instead of showing a blank page, and offers a copy of your data to download. A blank box in Insights settings counts as 0.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+71ee534511a821c8cb93f29c24c3eb7b96e1cde1e02c5ccbd2e30c72b75154c0  index.html
+4ce46e6b6a150bd038acb33096251615da1b025b73d20a1417af46b548d184fd  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.5 · Targets by type
 
 - **In the app since:** 2026-11-28
