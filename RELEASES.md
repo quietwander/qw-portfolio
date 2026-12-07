@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.6 · Import from your broker
+
+- **In the app since:** 2026-12-07
+- **Published:** 2026-12-07 (tag `v1.6`)
+- **MIT from:** 2028-12-07
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 535,908 | `de703237bc42e7f5142b9bd364ac37cd360b3bac21b9409dcbc387948e857eb5` |
+| `sw.js` | 730 | `99d661982da5c7d3875dbaeee39f8cc098f2b96f0298cdf6967b867500d74fa9` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: Import a positions file as you downloaded it from your broker: you say what each column is and which of your accounts each account number belongs to, or create the account right there; a file with a section for each account asks an account for each section. Lines the app can't use are skipped and listed with their line number. Nothing changes until you agree: first the differences (or "Your holdings match the file"), then Check your securities for new tickers, and Undo and remap puts everything back. The app remembers each file's layout (in Setup, Saved import layouts), so the next download goes straight to the differences. Get started replaces the setup questions: import a positions file, enter your accounts and shares yourself, or connect your cloud.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+de703237bc42e7f5142b9bd364ac37cd360b3bac21b9409dcbc387948e857eb5  index.html
+99d661982da5c7d3875dbaeee39f8cc098f2b96f0298cdf6967b867500d74fa9  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.5.1 · Your targets and accounts
 
 - **In the app since:** 2026-11-29
