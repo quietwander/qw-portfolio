@@ -4,7 +4,7 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
-## v1.6.1 · Holdings, easier to read and to export
+## v1.6.1 · Holdings, visual enhancement and Export CSV
 
 - **In the app since:** 2026-12-11
 - **Published:** 2026-12-11 (tag `v1.6.1`)
