@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.6.1 · Holdings, easier to read and to export
+
+- **In the app since:** 2026-12-11
+- **Published:** 2026-12-11 (tag `v1.6.1`)
+- **MIT from:** 2028-12-11
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 555,546 | `1a36be4fc4795719332eda6b3dec311ec1102e7a538a543f99530abf78301e1d` |
+| `sw.js` | 732 | `20c51181550da4139ee2372b2f920df8d9af40f0861f04c122da19e439e51b16` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: Holdings reads more calmly on a wider screen: the columns line up from one account to the next and are as wide as their numbers, so balances, big amounts and fractional shares always show whole; the edit boxes show when you point at a row. A cost basis to check has its ! right before the number. Export CSV, next to Import CSV, saves your holdings for the accounts you choose as a spreadsheet file for Excel, Google Sheets or Numbers, and Import CSV reads it back; the file is not encrypted. Next to Refresh prices, the bar says how old your prices are. Importing a file into an app with no accounts yet (or over the sample) can create its accounts, with their tax types, in one step. Buttons, links and marks are easier to read in the dark theme.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+1a36be4fc4795719332eda6b3dec311ec1102e7a538a543f99530abf78301e1d  index.html
+20c51181550da4139ee2372b2f920df8d9af40f0861f04c122da19e439e51b16  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.6 · Import from your broker
 
 - **In the app since:** 2026-12-07
