@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.7 · Import transactions from your broker
+
+- **In the app since:** 2026-12-13
+- **Published:** 2026-12-13 (tag `v1.7`)
+- **MIT from:** 2028-12-13
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 621,954 | `ea0f3f96f3e74cb145e75d737511df9af2a3140595929583a099ed86340f6172` |
+| `sw.js` | 730 | `dada8a11c469efa6f2fe51fddaae4cb6d4d5600e7b66bb6bea11638e381fbad3` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: Transactions → Import CSV reads your broker's activity file as you downloaded it, or a file of your own. You say what each column and each kind of line is; the app suggests, but money moves only when you say so, and a saved layout remembers your choices for the next file. Dividends, interest and reinvestments start as Skip (they're already in your balances), transfers between your accounts are paired, and nothing is added until you see the list, with lines already in the app left out. Undo and remap afterwards. Export CSV on the Transactions tab saves what the tab shows, or all of it, and Import CSV reads it back. New types Dividend, Interest and Reinvestment, and an Account filter. One set of words for money moving everywhere: Money in, Money out, Between accounts, Trade and Income. Grey text is a little darker, for easier reading.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+ea0f3f96f3e74cb145e75d737511df9af2a3140595929583a099ed86340f6172  index.html
+dada8a11c469efa6f2fe51fddaae4cb6d4d5600e7b66bb6bea11638e381fbad3  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.6.1 · Holdings, visual enhancement and Export CSV
 
 - **In the app since:** 2026-12-11
