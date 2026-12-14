@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.7.1 · Transactions import: privacy and checks
+
+- **In the app since:** 2026-12-14
+- **Published:** 2026-12-14 (tag `v1.7.1`)
+- **MIT from:** 2028-12-14
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 625,864 | `dedc6cc3d32b4a9f38149c80513e45074000fc95e6e9a5a55e0de1f0e8f37450` |
+| `sw.js` | 732 | `83879c09381d63c73f38c22e997f45ebbb3c2436a335a2dc62896ae9dc044bbc` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: Saved import layouts keep only the last 4 characters of an account number again, nothing worked out from the whole number. Account numbers written in a line's description are kept as their last 4 in the transaction's note; dates, prices and share counts stay as written. With "Type from" set to the first words, a description your layout hasn't seen before opens the import screen, so you see it before anything is added. The note about a fund inside the account shows only for lines that move $1 a share.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+dedc6cc3d32b4a9f38149c80513e45074000fc95e6e9a5a55e0de1f0e8f37450  index.html
+83879c09381d63c73f38c22e997f45ebbb3c2436a335a2dc62896ae9dc044bbc  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.7 · Import transactions from your broker
 
 - **In the app since:** 2026-12-13
