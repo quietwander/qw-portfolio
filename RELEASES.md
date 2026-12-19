@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.7.2 · Transactions: edit in place
+
+- **In the app since:** 2026-12-18
+- **Published:** 2026-12-18 (tag `v1.7.2`)
+- **MIT from:** 2028-12-18
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 654,805 | `3d58ba9d26494681b2d12704a096c26baaa1e8ef5311dc3139fc48fc93039d01` |
+| `sw.js` | 732 | `e195f9c37ec6bc7997ed577e945f41b4ee5bd77a645373d39ce7b9dfd8aed102` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: On wider screens, Transactions rows stay in place while you edit them. Point at a row, or Tab to it, and its boxes appear where the text was; the row saves when you leave it or press Enter, with the same checks as Add transaction, and Esc puts it back. Columns are sized from your transactions, so nothing shifts or is cut. Shares, Price and Amount fill each other in only where one is empty, and a filled amount is shown before it is saved. A new type, Other (no money moved), keeps a record such as a stock split in one account without counting as money in or out. The Add/Edit form has one short description of how each type counts. An import with nothing new to add says so. Show all is gone: Show 100 more, the years and the filters keep the tab quick with thousands of transactions.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+3d58ba9d26494681b2d12704a096c26baaa1e8ef5311dc3139fc48fc93039d01  index.html
+e195f9c37ec6bc7997ed577e945f41b4ee5bd77a645373d39ce7b9dfd8aed102  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.7.1 · Transactions import: privacy and checks
 
 - **In the app since:** 2026-12-14
