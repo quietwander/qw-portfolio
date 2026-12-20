@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.7.3 · Add position form, price dates and Clear notes
+
+- **In the app since:** 2026-12-20
+- **Published:** 2026-12-20 (tag `v1.7.3`)
+- **MIT from:** 2028-12-20
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 678,142 | `8848e398e365693b511d3ff89904c97ba4fb9aa4f51c854cd09a76cae3da8706` |
+| `sw.js` | 732 | `396283c10643c6d5de012b05b0e4538f71f8a33d5671f8340264d8104e571172` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: Holdings → Add position opens a form with the account, security, shares (or a Balance fund's balance) and cost basis, and shows the value before you save; nothing is added until you press Save, and a security the account already holds points you to that position. Alpha Vantage is asked for a fund's price at most twice a day, once and again after 7 pm Eastern when the day's price is out, at most 5 calls a minute across your tabs; when it says no, you see its own reason with your key hidden. A Manual price, and a price you type for a Live security, has a date: today when you type it, and you can change it from Setup's calendar. Cash at $1 stays at $1 unless you choose Use a price. Transactions has Clear notes…, which clears the notes of the transactions that match your filters, with Undo; imported descriptions such as "No Description" or "N/A" leave the note empty. In a tab marked out of date, an edit is put back instead of looking saved.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+8848e398e365693b511d3ff89904c97ba4fb9aa4f51c854cd09a76cae3da8706  index.html
+396283c10643c6d5de012b05b0e4538f71f8a33d5671f8340264d8104e571172  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.7.2 · Transactions: edit in place
 
 - **In the app since:** 2026-12-18
