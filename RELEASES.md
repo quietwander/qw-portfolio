@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.7.4 · Storage meter and Transactions filters
+
+- **In the app since:** 2026-12-21
+- **Published:** 2026-12-21 (tag `v1.7.4`)
+- **MIT from:** 2028-12-21
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 701,498 | `46fdf78af0332c9f07e071bdfe707936b150243ad4861ba2aed9a840f7a8aefb` |
+| `sw.js` | 732 | `818359a9d1857b6c83d2d22642393e5aeb6534d870f60d9d3883e57ffaa93fb9` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: Setup → Backup files shows how full this device's storage is, with room for about how many more transactions, what is using it, and ways to free some room (clearing notes, removing an older copy of your data); Insights tells you from 70%. An import or a backup that wouldn't fit is refused before anything changes. If this device can't save your changes, Cloud sync waits until it can, so the copy in your cloud is never replaced by older data. Transactions filters take several types, accounts or tickers at once; the Account filter matches either side, and the From and To filters are gone. Add account no longer adds an empty CASH position.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+46fdf78af0332c9f07e071bdfe707936b150243ad4861ba2aed9a840f7a8aefb  index.html
+818359a9d1857b6c83d2d22642393e5aeb6534d870f60d9d3883e57ffaa93fb9  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.7.3 · Add position form, price dates and Clear notes
 
 - **In the app since:** 2026-12-20
