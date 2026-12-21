@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.7.5 · Dashboard bars fixed
+
+- **In the app since:** 2026-12-21
+- **Published:** 2026-12-21 (tag `v1.7.5`)
+- **MIT from:** 2028-12-21
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 701,729 | `16bfede51ea9a7a8142ca79470e449de555d92648e4f912d22a02dedc8d9b544` |
+| `sw.js` | 732 | `65ea5bc647a184db4d39072b3188181e32b1b5a6f706f2cec503c36dec8ec8cd` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: On the Dashboard, the bars under Allocation vs target and By tax bucket show in full again; in v1.7.4 they were cut to a thin strip. Your figures and data were not affected. Nothing else changes.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+16bfede51ea9a7a8142ca79470e449de555d92648e4f912d22a02dedc8d9b544  index.html
+65ea5bc647a184db4d39072b3188181e32b1b5a6f706f2cec503c36dec8ec8cd  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.7.4 · Storage meter and Transactions filters
 
 - **In the app since:** 2026-12-21
