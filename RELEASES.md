@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.7.6 · Holdings in your own order, and a more thorough Erase
+
+- **In the app since:** 2026-12-22
+- **Published:** 2026-12-22 (tag `v1.7.6`)
+- **MIT from:** 2028-12-22
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 727,793 | `6b39e866deb00c46a3356b1ea28ba4061c93d3e9886b7f54678ce9e4104037e3` |
+| `sw.js` | 732 | `74445f91e8dcb56953deaeea724da32a06a8f6c76eb6a09b9b3eea8bceb37e3a` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: Holdings has Reorder on each account: move positions up or down, or sort them once, A–Z or largest first; cash keeps its place when you sort, and imports keep your order. Setup → Securities and prices is grouped by asset class, with securities you don't hold folded away; List shows the single table as before. Transactions' Ticker menu starts with what the chosen account holds. Erase data on this device now removes everything except the app's own settings, including your price keys, any older copy and the notes from price refreshes; other open tabs of the app let go of the data too, and a price refresh, cloud download or sign-in still running doesn't bring it back. With a password on, the notes from price refreshes are encrypted. If an older copy of your data can still be read when you set a password, the app asks what to do with it. After an auto-lock closes an open question, later questions open again.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+6b39e866deb00c46a3356b1ea28ba4061c93d3e9886b7f54678ce9e4104037e3  index.html
+74445f91e8dcb56953deaeea724da32a06a8f6c76eb6a09b9b3eea8bceb37e3a  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.7.5 · Dashboard bars fixed
 
 - **In the app since:** 2026-12-21
