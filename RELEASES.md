@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.8 · Tax lots
+
+- **In the app since:** 2026-12-23
+- **Published:** 2026-12-23 (tag `v1.8`)
+- **MIT from:** 2028-12-23
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 852,046 | `84b0c905dd478a7de5071f70aa4afb239b60051c48c63ece9b99f9c9deb2c424` |
+| `sw.js` | 730 | `ab0a73b8178650b1079ae51863832306d5322062513bacd97da65f9ea72a4622` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: Tax lots, for your taxable accounts. Turn it on in Setup, and a new Tax lots tab shows when each share was bought and what it cost (Open lots), and what your sales realized, short and long term, year by year (Realized gains). Add lots and sales yourself, with FIFO, LIFO and HIFO buttons that fill in the lots of a sale, or import them from your broker's CSV file, also when it lists lots under each security's name. Sales that look like ones you already have are left out unless you say otherwise. Each position's lots are compared with your shares in Holdings; the tab never changes Holdings or Transactions. Export CSV saves your open or closed lots as a plain file that isn't encrypted, and Import CSV reads it back. With Tax lots off, the other tabs look and work as before.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+84b0c905dd478a7de5071f70aa4afb239b60051c48c63ece9b99f9c9deb2c424  index.html
+ab0a73b8178650b1079ae51863832306d5322062513bacd97da65f9ea72a4622  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.7.6 · Holdings in your own order, and a more thorough Erase
 
 - **In the app since:** 2026-12-22
