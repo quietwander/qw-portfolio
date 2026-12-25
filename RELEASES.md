@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.9 · Lot history
+
+- **In the app since:** 2026-12-25
+- **Published:** 2026-12-25 (tag `v1.9`)
+- **MIT from:** 2028-12-25
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 897,461 | `a5a85f31e3e82c2b824cab28616fd46b8d374d4415846c82acf07cf16c638298` |
+| `sw.js` | 730 | `0ab30f59375185c24cddc9e24904b9ef61d6b21f04ca0540377d45269af2ead0` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: Tax lots has a third view, History: every lot of a security in the order you bought it, with its sales, what is left and what it realized. Export CSV saves it as a plain file that isn't encrypted. Insights uses the cost of your tax lots for losses to harvest and for the gain of a sale when the lots match Holdings, and says so when they don't. When you import open lots again, a lot that has fewer shares than in the app is shown beside it and you choose, and a lot that differs only by rounding is no longer added twice. Add sale can record a sale whose shares are already out of your open lots, and asks before it saves the same sale twice. You can edit a lot's shares until a sale belongs to it, and remove an adjustment. Fixed: a mutual fund could be shown as priced today while the app still had an older price; a holding with no price was listed as a loss to harvest; and a second open tab could undo a new password or an Erase.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+a5a85f31e3e82c2b824cab28616fd46b8d374d4415846c82acf07cf16c638298  index.html
+0ab30f59375185c24cddc9e24904b9ef61d6b21f04ca0540377d45269af2ead0  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.8.1 · Mutual fund prices fixed
 
 - **In the app since:** 2026-12-23
