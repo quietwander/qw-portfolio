@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.10 · Benchmark funds
+
+- **In the app since:** 2026-12-25
+- **Published:** 2026-12-25 (tag `v1.10`)
+- **MIT from:** 2028-12-25
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 907,133 | `6f0b8772020c76b04fbb293023f23d8bcbed4c3b4121f4d7ca46cafa460b94ed` |
+| `sw.js` | 731 | `4d4689c1cea81bfdadfc6a2e8b6f2c794c0e519e6e08bc5f4464489a1de7a5dc` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: "Your targets" can use VOO for Equities, alone or with VXUS. When you change its funds, past years follow too, unless you untick the box; each past year keeps its target percentages, and a year the app can't read with certainty is left as it is and named. New portfolios start with BIL as the cash fund instead of SGOV, which only started in 2020; if you use SGOV, nothing changes until you choose another fund. Fixed: turning the mouse wheel or pressing an up or down arrow changed the number in the box you were in, and the app saved it; and Undo after taking a copy from Cloud sync could also undo the step before it.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+6f0b8772020c76b04fbb293023f23d8bcbed4c3b4121f4d7ca46cafa460b94ed  index.html
+4d4689c1cea81bfdadfc6a2e8b6f2c794c0e519e6e08bc5f4464489a1de7a5dc  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.9.1 · Year-end balances reminder
 
 - **In the app since:** 2026-12-25
