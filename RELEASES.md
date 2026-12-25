@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.10.1 · Transactions list fixed
+
+- **In the app since:** 2026-12-25
+- **Published:** 2026-12-25 (tag `v1.10.1`)
+- **MIT from:** 2028-12-25
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 908,918 | `418be4a82643badec91c9934ddc7fae631db34908a210cc064f1d5e31a002df5` |
+| `sw.js` | 733 | `1283d8f730d7823e29449f81c9aafc00d2aca44b7248466b782f684d273f0d81` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: Two fixes in Transactions. A month you opened could disappear from the list when the months above it already filled it; now it shows all its transactions, the other months stay, and the month you tap keeps its place on the screen. And the Note, Price, Flow and Net cash flow columns, which fold in a small window, now come back by themselves when the window gets wider. Nothing else changes.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+418be4a82643badec91c9934ddc7fae631db34908a210cc064f1d5e31a002df5  index.html
+1283d8f730d7823e29449f81c9aafc00d2aca44b7248466b782f684d273f0d81  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.10 · Benchmark funds
 
 - **In the app since:** 2026-12-25
