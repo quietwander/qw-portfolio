@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.11 · Year-end checklist
+
+- **In the app since:** 2026-12-26
+- **Published:** 2026-12-26 (tag `v1.11`)
+- **MIT from:** 2028-12-26
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 919,726 | `38874fa8b1844df768adc8e527e93a95ed6c16439bd3f131b6c0b5ff7d4a207b` |
+| `sw.js` | 731 | `451bf9d006efdcab605f49f6b861f9a495b18865f51f92ba822782a26ab18951` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: From December 1 to January 31, Insights has a year-end checklist: the gains you realized this year, from the sales in Tax lots; losses you could still harvest, with the last trading day; the contributions and Roth conversions you logged, with last year beside them; and your Dec 31 balances. In January it starts with those balances, and once they are saved you can export a copy of your data as the year ended. It says when a holding couldn't be checked for losses. The checklist only reads your data, and you can fold it. The harvesting note now names the last trading day when December 31 falls on a weekend.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+38874fa8b1844df768adc8e527e93a95ed6c16439bd3f131b6c0b5ff7d4a207b  index.html
+451bf9d006efdcab605f49f6b861f9a495b18865f51f92ba822782a26ab18951  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.10.1 · Transactions list fixed
 
 - **In the app since:** 2026-12-25
