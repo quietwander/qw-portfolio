@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.12 · Yearly fund returns filled in
+
+- **In the app since:** 2026-12-27
+- **Published:** 2026-12-27 (tag `v1.12`)
+- **MIT from:** 2028-12-27
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 942,943 | `6311ce0f4382f7813fe2308103539f089d24f51fa3d5e761f75c948bf3391d80` |
+| `sw.js` | 731 | `ace679c789e7a804501c1f100dc3e4cb1371f7df7b8b11bb006c0701a8ed8f0a` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: With an Alpha Vantage key, the app fills in the past yearly returns of your benchmark funds by itself after a price refresh, with last Dec 31's price and the yield. What you typed always wins: the app's figures are grey, and clearing yours brings the app's back. It asks about once a month for each benchmark fund, after the prices and only with requests to spare. This year's return so far is worked out by the app and is no longer a box, unless a price is missing. A typed return or Dec 31 price that is far from Alpha Vantage's is pointed out, and changes only if you say so. For this, the tickers of your benchmark funds go to Alpha Vantage, also when another provider prices them. Without an Alpha Vantage key nothing changes.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+6311ce0f4382f7813fe2308103539f089d24f51fa3d5e761f75c948bf3391d80  index.html
+ace679c789e7a804501c1f100dc3e4cb1371f7df7b8b11bb006c0701a8ed8f0a  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.11 · Year-end checklist
 
 - **In the app since:** 2026-12-26
