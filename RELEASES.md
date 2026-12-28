@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.14 · Benchmarks: a new layout, and a fund per class
+
+- **In the app since:** 2026-12-28
+- **Published:** 2026-12-28 (tag `v1.14`)
+- **MIT from:** 2028-12-28
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 1,011,791 | `57901368814181de5822ef44e10b9b9e39319564441d73a1f3152ef522a7a458` |
+| `sw.js` | 731 | `fe99ae5b37bd5c5a8052156a72e7041894831dc82ee06b47d3cb0402d4bb1b8a` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: Benchmarks in Setup have a new layout. All funds are in one table, grouped by type, with the figures you typed underlined; click one to change it. Choose a benchmark above the table to see only its funds, their weights and its own return each year. Put your benchmarks in your own order, which is also the order in Compare with. On a phone, Benchmarks and Funds are two tabs with one line per fund. If you set targets by class, each class can have its own fund in "Your targets", so the benchmark follows your class targets; nothing changes until you choose it. A benchmark whose weights don't add up to 100% no longer has figures in Performance, because they came out too low or too high; Performance says so, with a link to fix it. Renaming the benchmark chosen in Compare with keeps it chosen. A new fund gets its price right after Save, if prices refresh by themselves. Update the app on all your devices: an older version keeps the class funds, but shows "Your targets" by type.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+57901368814181de5822ef44e10b9b9e39319564441d73a1f3152ef522a7a458  index.html
+fe99ae5b37bd5c5a8052156a72e7041894831dc82ee06b47d3cb0402d4bb1b8a  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.13 · Leave accounts out of your portfolio
 
 - **In the app since:** 2026-12-28
