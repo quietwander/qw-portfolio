@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.13 · Leave accounts out of your portfolio
+
+- **In the app since:** 2026-12-28
+- **Published:** 2026-12-28 (tag `v1.13`)
+- **MIT from:** 2028-12-28
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 961,999 | `5aa6cd3e290d803e62d0988f3bbfe86f7f4f97f350cd4d3aa04cab665d9bf212` |
+| `sw.js` | 731 | `0772efee976597ad2acc156c94728923c2fc1d3f897f37a32d86a576a1ce9b86` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: You can leave accounts out of your portfolio, for example a spouse's account, or one you keep as a watchlist. Set an account to Excluded in Setup, and it no longer counts in your totals, allocation and returns, past years included. It still counts for taxes, and its balances are still saved, so setting it back to Included brings everything back. The Dashboard says what is left out, and Choose accounts brings excluded accounts into the figures for a look, on that device only. Performance shows each excluded account's own return. A transfer between an included and an excluded account counts as money in or out. Update the app on all your devices: an older version keeps the setting, but still counts the account. Tax lots import: in files without tickers, two securities with the same name are asked about separately when a class, CUSIP or fund number tells them apart.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+5aa6cd3e290d803e62d0988f3bbfe86f7f4f97f350cd4d3aa04cab665d9bf212  index.html
+0772efee976597ad2acc156c94728923c2fc1d3f897f37a32d86a576a1ce9b86  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.12 · Yearly fund returns filled in
 
 - **In the app since:** 2026-12-27
