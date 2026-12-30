@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.15 · Tax lots linked to your transactions, and stock splits
+
+- **In the app since:** 2026-12-30
+- **Published:** 2026-12-30 (tag `v1.15`)
+- **MIT from:** 2028-12-30
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 1,082,964 | `acf1701a8444622b0533ab512261d5d9082a1ecbd92f5260026763d50ec79a4f` |
+| `sw.js` | 731 | `39ce21a7d70c4b0da9db732edc2b8ab60ae2da7ede65d14633d07994f1c24228` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: With Tax lots on, a purchase or sale no longer has to be entered twice. Add transaction can also add the tax lot, and after a sale you choose the lots that were sold. Purchases and sales that have no lots yet are marked in Transactions and listed in Tax lots, from January 1, 2027 on; add their lots there, or import your broker's lots file, and the marks go away. When a purchase and its lot differ as after a stock split, the app asks; you can also record a split yourself. A split never changes Holdings or your transactions. When you change or delete a transaction that has a lot, the app asks what to do with the lot. When you import lots, a lot that looks like one you already have is asked about instead of added twice. A ? beside Import CSV in Tax lots shows what the file needs. Fixed: selecting a number with the mouse in Transactions no longer jumps to the date, Add transaction keeps your filters, the Ticker filter goes from A to Z, a picked date shows right away, and long help pages open at the top. Update the app on all your devices: an older version keeps the links and splits, but doesn't count splits when it deletes a sale.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+acf1701a8444622b0533ab512261d5d9082a1ecbd92f5260026763d50ec79a4f  index.html
+39ce21a7d70c4b0da9db732edc2b8ab60ae2da7ede65d14633d07994f1c24228  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.14 · Benchmarks: a new layout, and a fund per class
 
 - **In the app since:** 2026-12-28
