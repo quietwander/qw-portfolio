@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.17 · Losses to harvest, lot by lot, and shorter Insights
+
+- **In the app since:** 2026-12-31
+- **Published:** 2026-12-31 (tag `v1.17`)
+- **MIT from:** 2028-12-31
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 1,140,609 | `c8b9fb80212133741c48a2f62831741d717decc6c6f11c01dd40f339283f7692` |
+| `sw.js` | 731 | `7a007c62bb6390396fda3a40a692ded216b25ac0888d07660e50836c83aaf928` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: Insights is shorter. Each note starts with what to do or the amount, and the rest opens with Where to trade or How this works. With Tax lots on, the losses you could harvest are found lot by lot, also in a security that is up as a whole; open a security to see which lots are down, by how much, and whether they are short or long term. After a sale at a loss, Insights says until when to wait before you buy the security back, in any account, and about how much of the loss may not count if you already did. Add transaction reminds you too, and never holds up Save. Recent purchases are now found in Tax lots as well as in Transactions, each counted once. In Transactions, the Type filter has Stock split, under Other; before, choosing a type hid your recorded splits. In Income, Realized gains stays when you choose several taxable accounts or tickers, with a figure for each, and Retirement + HSA adds up your tax-deferred, tax-free and HSA accounts. Nothing new is stored, so going back to v1.16 keeps all your data.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+c8b9fb80212133741c48a2f62831741d717decc6c6f11c01dd40f339283f7692  index.html
+7a007c62bb6390396fda3a40a692ded216b25ac0888d07660e50836c83aaf928  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.16 · Income: what your investments paid you
 
 - **In the app since:** 2026-12-30
