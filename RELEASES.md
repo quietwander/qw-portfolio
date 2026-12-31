@@ -4,6 +4,30 @@ Every published release of QW Portfolio, newest first, with the SHA-256 fingerpr
 
 "Published" is the date the release was added to this repository under the licence (`LICENSE`); the release also becomes available under the MIT licence on "MIT from".
 
+## v1.16 · Income: what your investments paid you
+
+- **In the app since:** 2026-12-30
+- **Published:** 2026-12-30 (tag `v1.16`)
+- **MIT from:** 2028-12-30
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `index.html` | 1,122,042 | `24a6bce7145f002c81c6aa0d6488150fbfb8cb119c913110b08af2e0b114dfc7` |
+| `sw.js` | 731 | `5c65029a6b077e1fd1fded3a1cea656cde998603643a2836daf8897423d70b4f` |
+| `manifest.webmanifest` | 672 | `0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76` |
+| `icon.svg` | 8,071 | `5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f` |
+
+What's new: Transactions has a new view, Income, with your dividends, interest and capital gain distributions by year, month or quarter, account and security, and the taxable part beside the total. Choose List or Income at the top; a click on a total opens its transactions. Income adds up what is recorded in Transactions. The import still starts these lines as Skip, so choose Dividend, Interest or Capital Gain to bring them in, also from a file you imported before. Capital Gain is a new type, for the capital gain distributions of funds. When a broker takes back a payment, its minus amount is now kept and lowers your income; before, the import dropped the minus. Import such a file again, and the app offers to put the minus back; it changes nothing unless you tick it. A file that writes all its income with a minus, as GnuCash does, is read as ordinary income, and the import says so; otherwise it asks. With Tax lots on, Income and Realized gains show each other's total for the year, and the year-end checklist shows the income in your taxable accounts. The Ticker menu of a transaction also offers securities found in that account's transactions that aren't in Setup. Update the app on all your devices: an older version keeps amounts with a minus, but can't edit them.
+
+For `sha256sum -c` (Linux) or `shasum -a 256 -c` (Mac), save these lines as `SHA256SUMS` next to the files:
+
+```
+24a6bce7145f002c81c6aa0d6488150fbfb8cb119c913110b08af2e0b114dfc7  index.html
+5c65029a6b077e1fd1fded3a1cea656cde998603643a2836daf8897423d70b4f  sw.js
+0d12f48762c52a7007a8bfa241bedced5f020f8406548c2fbea5f94bb29f5a76  manifest.webmanifest
+5f6d0989b2c18cca22efcc8dac935a94b07d1d7c2b2891eafb0040b38e10085f  icon.svg
+```
+
 ## v1.15 · Tax lots linked to your transactions, and stock splits
 
 - **In the app since:** 2026-12-30
